@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "week": "2026-11-29",
+  "generated_at": "2026-11-29T22:57:35+08:00",
+  "timezone": "Asia/Taipei",
+  "games": [
+    {
+      "name": "原神",
+      "sections": {
+        "version": "目前為 7.2，正值第二期祈願。[1]",
+        "banners": "亞洲服 11/24 18:00 至 12/15 14:59。角色祈願五星為茲白、莉奈婭，武器祈願五星為 Lightbearing Moonshard（單手劍）、Golden Frostbound Oath（弓）。同期開放納塔集錄祈願。[1]",
+        "free_rewards": "7.2 更新後新註冊且解鎖祈願的旅人，可自選一名常駐五星角色。[2]"
+      },
+      "sources": [
+        {
+          "title": "7.2 第二期祈願公告",
+          "url": "https://www.hoyolab.com/article/47494924"
+        },
+        {
+          "title": "新旅人自選常駐五星公告",
+          "url": "https://www.hoyolab.com/article/47284164"
+        }
+      ]
+    },
+    {
+      "name": "絕區零",
+      "sections": {
+        "version": "目前為 3.3，3.4 將於 12/2 上線。[1][2]",
+        "banners": "3.3 下半代理人及音擎變頻為 11/11 12:00 至 12/1 14:59（亞洲服）。[3]",
+        "ending_events": "3.3 七日登入活動於 12/1 03:59 截止。需繩網等級 5 並於序章解鎖活動功能，累計登入七天可領加密母帶 ×10。[1]",
+        "login": "3.4 登入福利包含聯動 S 級代理人 Robin 及養成配套；版本簽到另有加密母帶 ×10、邦布券 ×10 等獎勵。[2]",
+        "free_rewards": "3.4 參與 Lost in a Theatrical Dream 活動可免費獲得聯動邦布帕姆。[2]"
+      },
+      "sources": [
+        {
+          "title": "3.3 版本更新公告",
+          "url": "https://zenless.hoyoverse.com/en-us/news/166963"
+        },
+        {
+          "title": "3.4 福利公告",
+          "url": "https://zenless.hoyoverse.com/en-us/news/167400"
+        },
+        {
+          "title": "3.3 下半限時頻道",
+          "url": "https://zenless.hoyoverse.com/en-us/news/167269"
+        }
+      ]
+    },
+    {
+      "name": "鳴潮",
+      "sections": {
+        "version": "目前為 3.8，於 11/12 上線。[1][2]",
+        "banners": "3.8 更新起至 12/3 09:59（亞洲服），五星共鳴者席格莉卡、仇遠及對應五星武器 Solsworn Ciphers、Emerald Sentence 限時提升。[1]",
+        "ending_events": "第一期角色試用隨對應卡池於 12/3 09:59 截止，完成試用挑戰可領獎。達聯覺等級 5 或符合公告所列任一主線／試煉條件即可參與卡池。[1]"
+      },
+      "sources": [
+        {
+          "title": "3.8 第一期共鳴者與武器喚取",
+          "url": "https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754"
+        },
+        {
+          "title": "3.8 版本維護公告",
+          "url": "https://wutheringwaves.kurogames.com/fr/main/news/detail/5777"
+        }
+      ]
+    },
+    {
+      "name": "明日方舟：終末地",
+      "sections": {
+        "version": "目前為 Meeting You in the World o'Shrooms，亞洲服 11/25 06:00–12:00 維護後開啟。[1]",
+        "upcoming": "12/2 12:00 開放 Despot Weaponized 首關及其限時挑戰，完成指定挑戰可得嵌晶玉 ×1200 等獎勵。第二關 12/9 04:00 開放，同時開始理智補給活動。[1]",
+        "login": "Roaming Wilderpaw 累計簽到七天可得專屬尋訪憑證 ×5，至 12/23 11:59。[1]",
+        "free_rewards": "12/16 12:00 至下版維護前，登入並參與指定玩法可免費取得滿潛能五星幹員 Mimino 及五星手銃 Star of Tomorrow。[1]",
+        "changes": "完成指定重建任務可解鎖武陵舊區重建；能力矩陣將缺少的升級材料優先顯示。[1]"
+      },
+      "sources": [
+        {
+          "title": "版本更新、活動與修正公告",
+          "url": "https://endfield.gryphline.com/en-us/news/0740"
+        }
+      ]
+    },
+    {
+      "name": "崩壞：星穹鐵道",
+      "sections": {
+        "version": "目前為 4.7，於 11/11 更新。[1]",
+        "banners": "4.7 更新後至 12/2 11:59（亞洲服）復刻銀狼 LV.999、火花、爻光及對應光錐。Aeon ★ Aha 與其五星光錐同期起開放，至 12/22 15:00。[1]",
+        "ending_events": "4.7 Discord 任務至 12/1（UTC+8），建立遊戲角色後可依官方公告在 Discord 接受任務，完成後領取獎勵。[2]"
+      },
+      "sources": [
+        {
+          "title": "4.7 第一期活動躍遷",
+          "url": "https://www.hoyolab.com/article/47385253?reply=1"
+        },
+        {
+          "title": "4.7 Discord 任務公告",
+          "url": "https://www.hoyolab.com/article/47398071"
+        }
+      ]
+    }
+  ]
+}
