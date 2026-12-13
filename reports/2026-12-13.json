@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "week": "2026-12-13",
+  "generated_at": "2026-12-13T23:23:56+08:00",
+  "timezone": "Asia/Taipei",
+  "games": [
+    {
+      "name": "原神",
+      "sections": {
+        "version": "目前為7.2。7.3「她所眷愛的世界」12/16更新。[1][2]",
+        "ending_events": "「長夜」網頁活動於12/15 23:59截止。冒險等階≥1，完成網頁任務後點亮剪影可領原石，全數點亮另有原石。[3]",
+        "banners": "7.2下半11/24 18:00至12/15 14:59，茲白、莉奈婭及武器「朏魄含光」「霜結的誓金枝」機率提升；同時開放納塔集錄祈願。12/16更新後，安娜絲塔夏（冰）與達妮卡（雷）各自的活動祈願開放。[4][2][5]",
+        "upcoming": "12/16更新深境螺旋第2期。[6]"
+      },
+      "sources": [
+        {
+          "title": "7.3版本預告",
+          "url": "https://genshin.hoyoverse.com/zh-tw/news/detail/167646"
+        },
+        {
+          "title": "安娜絲塔夏角色技能與活動祈願",
+          "url": "https://genshin.hoyoverse.com/zh-tw/news/detail/167566"
+        },
+        {
+          "title": "「長夜」網頁活動公告",
+          "url": "https://genshin.hoyoverse.com/zh-tw/news/detail/167624"
+        },
+        {
+          "title": "7.2下半活動祈願一覽",
+          "url": "https://genshin.hoyoverse.com/zh-tw/news/detail/167370"
+        },
+        {
+          "title": "達妮卡角色技能與活動祈願",
+          "url": "https://genshin.hoyoverse.com/zh-tw/news/detail/167656"
+        },
+        {
+          "title": "7.2版本更新說明",
+          "url": "https://genshin.hoyoverse.com/en/news/detail/167187"
+        }
+      ]
+    },
+    {
+      "name": "絕區零",
+      "sections": {
+        "version": "3.4「長日終盡」已於12/2更新，版本至2027/1/13 06:00。[1][2]",
+        "ending_events": "「先遣賞金-區域巡防」12/14 04:00至12/19 03:59。繩網≥21級、完成「繩之道I」並解鎖區域巡防後可參加，挑戰獎勵翻倍。[3]",
+        "banners": "3.4更新後至2027/1/12 14:59，S級代理人挽晝、知更鳥及S級音擎蜃炎夢火、星韻流彩機率提升。[4]",
+        "upcoming": "「心意不可思議！」12/16 10:00至2027/1/4 03:59。繩網≥20級且完成主線第一章幕間，閱覽心箋可領菲林、邦布券及養成材料。[1]",
+        "login": "「全新放送」至2027/1/12 03:59，繩網≥5級、完成「兔與繩」並解鎖活動後，累計登入7天送加密母帶×10。[1]",
+        "free_rewards": "3.4至3.5期間登入可免費領S級知更鳥、直升40級材料及一套主屬性訂製驅動光碟。「戲夢不知歸處」至2027/1/12 03:59，完成限時任務可領聯動邦布「帕姆」。[5][6]",
+        "changes": "3.4修正「零號空洞：矩陣行動」中洛克茜、克拉蕾的契合鳴徽取得異常。[1]"
+      },
+      "sources": [
+        {
+          "title": "3.4版本更新公告",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/167559"
+        },
+        {
+          "title": "3.4正式上線影片",
+          "url": "https://www.youtube.com/watch?v=vqBMHTrV6t8"
+        },
+        {
+          "title": "先遣賞金：區域巡防活動說明",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/168277?catchSpider=1&page=character"
+        },
+        {
+          "title": "3.4版本限時頻道",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/167503"
+        },
+        {
+          "title": "3.4版本亮點速覽",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/167509"
+        },
+        {
+          "title": "戲夢不知歸處活動說明",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/167527?catchSpider=1"
+        }
+      ]
+    },
+    {
+      "name": "鳴潮",
+      "sections": {
+        "version": "目前為3.8「舊夢凋零的百合」，4.0「歸於暮鄉的舊痂」於12/22更新。[1][2][3]",
+        "ending_events": "「嗚嗚企劃・整備」至12/17 03:59，完成委託可領印花並換取嗚嗚物流配送獎勵。[1]",
+        "banners": "12/3 10:00至12/21 11:59，5星共鳴者秧秧·玄翎、穗穗、緋雪，以及5星武器天之蒼蒼、棲霞飲露、灼霜限時機率提升。[4]",
+        "upcoming": "4.0將開放《電馭叛客：邊緣行者》聯動喚取返場。[5]",
+        "login": "「昔夢贈禮」七日簽到及「風之所向」限時登入皆至12/21 03:59，登入後在各自活動頁領取當日獎勵。[1]",
+        "changes": "3.8新增戰術全像挑戰；第二期終局矩陣挑戰至12/22 03:59。[1]",
+        "codes": "4.0前瞻碼 NEWFEDERATION、CHAPTEROFTHEYEAR、MECHREADY 合計可領星聲×300，12/14 00:00失效。於遊戲內設定的兌換碼功能輸入。[6]"
+      },
+      "sources": [
+        {
+          "title": "3.8版本內容說明",
+          "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783"
+        },
+        {
+          "title": "官方公告：4.0前瞻與聯動返場",
+          "url": "https://wutheringwaves.kurogames.com/zh-tw/main/"
+        },
+        {
+          "title": "4.0官方更新預覽影片",
+          "url": "https://www.youtube.com/watch?v=QMGPtx5ETK4"
+        },
+        {
+          "title": "3.8第二期角色及武器喚取",
+          "url": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850"
+        },
+        {
+          "title": "4.0電馭叛客聯動返場公告",
+          "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5878"
+        },
+        {
+          "title": "4.0官方前瞻特別通訊與兌換碼",
+          "url": "https://www.youtube.com/watch?v=G0xsBkBawdk"
+        }
+      ]
+    },
+    {
+      "name": "明日方舟：終末地",
+      "sections": {
+        "version": "目前為「穿越甚大蘑境與你相逢」，11/25亞服更新維護為06:00至12:00。[1]",
+        "ending_events": "首輪「理智補給」至12/16 04:00，每日完成指定任務可領理智消耗許可及緊急理智加強劑。[1]",
+        "banners": "小刻特許尋訪從本版更新後至12/23 11:59，6星武器甜美交易自本版更新後起，計至第3期特許尋訪結束。潔爾佩塔、使命必達自更新後至12/16 11:59；洛西、狼之緋的重構池12/16 12:00接續至下次維護前。[1]",
+        "upcoming": "12/16 12:00開放「方興！競技大會！」及「幸運蘿蔔」遊樂活動，完成關卡或兌換活動道具分別可得嵌晶玉×1200及×1000；12/23 12:00開放「分揀吧！管禮員」，體驗網頁關卡可領嵌晶玉×300及折金票。[1]",
+        "login": "「漫野探奇」至12/23 11:59，累計簽到7日送尋訪憑證×5。12/12至12/14每日12:00寄送嵌晶玉×1000，更新維護前建角並解鎖信箱即可收取。[1][2]",
+        "free_rewards": "12/16 12:00起至下次維護前，登入並參與「行軍者的報到」指定玩法，可領滿潛能5星幹員米米諾與滿潛能5星手銃明日之星。[1]",
+        "changes": "本版能力擴展介面會優先顯示數量不足的材料。[1]"
+      },
+      "sources": [
+        {
+          "title": "版本更新、亞服活動及尋訪公告",
+          "url": "https://endfield.gryphline.com/zh-tw/news/0740"
+        },
+        {
+          "title": "致管理員的謝禮",
+          "url": "https://endfield.gryphline.com/zh-tw/news/5290"
+        }
+      ]
+    },
+    {
+      "name": "崩壞：星穹鐵道",
+      "sections": {
+        "version": "目前為4.7；4.8「來自膠捲的旅客」12/23上線。[1][2]",
+        "banners": "星神★阿哈與專屬光錐自11/11更新後至12/22 15:00機率提升；黃泉、丹恆・飲月、景元及各自專屬光錐於12/2 12:00至12/22 15:00復刻。[3]",
+        "upcoming": "新一期忘卻之庭「混沌回憶」12/14 04:00開放，該期我方普攻傷害提高50%。[1]",
+        "login": "4.7期間開拓等級≥4，累計簽到可領星軌專票×20。[1]",
+        "free_rewards": "4.7期間可從黃泉、丹恆・飲月、景元中免費選一位，並領直升60級養成材料。4.8更新後至5.0結束前，登入免費領限定5星耀嘉音及養成材料。[1][4]",
+        "changes": "4.7新增可改變角色能力的親和星魂，須同時擁有對應角色與親和星魂才能啟用。[1]",
+        "codes": "4.8前瞻碼 HT4DV8SBYFTB、7SLDDQTSZESF、4A5DU8BBHXT3 於12/14 00:00失效。由公告內各碼連結前往官方兌換頁。[5]"
+      },
+      "sources": [
+        {
+          "title": "4.7版本更新與活動詳情",
+          "url": "https://www.hoyolab.com/article/47394097?reply=1"
+        },
+        {
+          "title": "4.8官方前瞻節目與上線日期",
+          "url": "https://www.youtube.com/watch?v=AaW6XK_tETg"
+        },
+        {
+          "title": "4.7下半活動躍遷",
+          "url": "https://www.hoyolab.com/article/47618004?reply=1"
+        },
+        {
+          "title": "聯動5星角色登入領取公告",
+          "url": "https://www.hoyolab.com/article/47507004?lang=en-us"
+        },
+        {
+          "title": "4.8前瞻官方回顧及兌換入口",
+          "url": "https://www.hoyolab.com/article/47758481"
+        }
+      ]
+    }
+  ]
+}
