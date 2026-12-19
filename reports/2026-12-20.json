@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "week": "2026-12-20",
+  "generated_at": "2026-12-20T07:06:42+08:00",
+  "timezone": "Asia/Taipei",
+  "games": [
+    {
+      "name": "原神",
+      "sections": {
+        "version": "7.3「她所眷愛的世界」已於 12/16 更新。[1]",
+        "banners": "7.3 第一期自 12/16 更新後至 1/5 17:59。五星角色安娜絲塔夏、達妮卡與五星武器「銀晝」（弓）、「春潮」（雙手劍）分別在對應祈願提升機率。[2]",
+        "upcoming": "1/1 更新新一期幻想真境劇詩。[3]",
+        "free_rewards": "12/30 23:59 前接受 Discord Quest，開著桌面版 Discord 並在 PC 遊玩至少 15 分鐘，可獲限量兌換獎勵，包括原石×20。領取期限至 1/26 23:59。[4]",
+        "changes": "7.3 修正了特定情況下，傳送後部分已裝備小道具無法顯示的問題。[5]"
+      },
+      "sources": [
+        {
+          "title": "7.3 版本更新說明",
+          "url": "https://genshin.hoyoverse.com/zh-tw/news/detail/168359"
+        },
+        {
+          "title": "7.3 第一期活動祈願",
+          "url": "https://genshin.hoyoverse.com/zh-tw/news/detail/168308"
+        },
+        {
+          "title": "7.3 更新說明・劇詩排程",
+          "url": "https://genshin.hoyoverse.com/es/news/detail/168359"
+        },
+        {
+          "title": "7.3 Discord Quest 官方公告",
+          "url": "https://www.hoyolab.com/article/47832778?lang=ja-jp"
+        },
+        {
+          "title": "7.3 官方修正清單",
+          "url": "https://www.hoyolab.com/article/47807626?lang=en-us"
+        }
+      ]
+    },
+    {
+      "name": "絕區零",
+      "sections": {
+        "version": "目前為 3.4「長日終盡」，版本至 1/13 06:00。[1]",
+        "banners": "12/2 更新後至 1/12 14:59，S 級挽晝、知更鳥及各自音擎「蜃炎夢火」、「星韻流彩」機率提升。官方福利快報預告卡芙卡於 1/1 後加入限時調頻。[2][3]",
+        "upcoming": "12/23 10:00 開放「滿格音浪大作戰」，繩網等級 20 且完成主線第一章幕間可參與，獎勵有菲林與邦布券。1/1 10:00 開放「喀嚓！焦點追蹤！」，可取調律校音器、菲林與邦布券。[1]",
+        "login": "「全新放送」累登七天領加密母帶×10。12/23 10:00 起另開「嗯呢」從天降與「星途赴約」，各登七天可領邦布券×10、菲林×240及帕姆配飾。以上三項至 1/12 03:59。1/1 10:00 起「驚喜派送中」累登七天另領菲林×1600，同樣至 1/12 03:59。[1]",
+        "free_rewards": "至 2/24 05:59，解鎖活動且繩網等級達 5 即可登入領限定 S 級知更鳥、升至 40 級的養成補給和驅動光碟。至 1/12 03:59，完成「戲夢不知歸處」限時任務可領聯動邦布帕姆。[1]",
+        "changes": "3.4 新增迷宮詭域的黑水基地、解算拓金及限時拍賣，可參與四人競拍。[1]"
+      },
+      "sources": [
+        {
+          "title": "3.4 版本更新公告",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/167559?catchSpider=1&lang=zh-tw"
+        },
+        {
+          "title": "3.4 版本限時頻道",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/167503"
+        },
+        {
+          "title": "3.4 版本福利快報",
+          "url": "https://zenless.hoyoverse.com/zh-tw/news/167400?catchSpider=1"
+        }
+      ]
+    },
+    {
+      "name": "鳴潮",
+      "sections": {
+        "version": "目前為 3.8。4.0「歸於暮鄉的舊痂」12/20 10:00 開放預下載，12/22 04:00–11:00 維護。[1]",
+        "ending_events": "12/21 03:59 前可完成夢境戰鬥活動 Dreamfield Odyssey 取得活動稱號，並領取 3.8 七日簽到與「風之所向」當日獎勵。[2][3]",
+        "banners": "3.8 下半自 12/3 10:00 至 12/21 11:59，五星秧秧・玄翎、穗穗、緋雪及武器「天之蒼蒼」、「棲霞飲露」等限時 UP。4.0 確認新增五星安娜、露希爾及音感儀「魘欲」。[4][1]",
+        "upcoming": "4.0 預告包含「布法羅淘金記」探索、「新邦舊痕」留影與「方塊對決・命運博弈」。[1]",
+        "login": "4.0 公告列出「曠野贈禮」七日簽到與「殼中之夢」限時簽到。[1]",
+        "free_rewards": "12/22 04:00 前已建角且解鎖郵件者，4.0 維護後可領星聲×300、結晶溶劑×2，至下次版本維護前。[1]",
+        "changes": "4.0 新增前往新聯邦的潮汐任務快速體驗，改善手把操作，並為 iOS 提供補幀選項。[1]"
+      },
+      "sources": [
+        {
+          "title": "4.0 更新維護與內容預告",
+          "url": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5915"
+        },
+        {
+          "title": "3.8 活動時間及獎勵",
+          "url": "https://wutheringwaves.kurogames.com/en/main/news/detail/5783"
+        },
+        {
+          "title": "3.8 繁中版本說明",
+          "url": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5708"
+        },
+        {
+          "title": "3.8 第二期角色與武器活動喚取",
+          "url": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850"
+        }
+      ]
+    },
+    {
+      "name": "明日方舟：終末地",
+      "sections": {
+        "version": "目前為「穿越甚大蘑境與你相逢」，11/25 上線。[1]",
+        "ending_events": "12/23 04:00 前完成「豐碑揭示·暴虐」指定挑戰可領嵌晶玉×1200；11:59 前完成小刻試用可領嵌晶玉×100及裝備；12:00 前在武陵舊水壩做指定任務可領嵌晶玉×1200。[1]",
+        "banners": "小刻特許尋訪自本版更新後至 12/23 11:59。「恣遊申領」武庫六星長柄武器「甜美交易」UP，自小刻起計三期特許尋訪。[1]",
+        "upcoming": "12/23 12:00 開放網頁禮盒分揀，完成關卡可領嵌晶玉×300。12/27 12:00 更新三個協議空間。12/31 04:00 至 1/7 04:00 完成每日指定任務可領理智補給。[1]",
+        "login": "「漫野探奇」至 12/23 11:59，累計簽到七天可領漫野探奇尋訪憑證×5。[1]",
+        "free_rewards": "版本維護前登入並參與指定玩法，可領滿潛能五星米米諾及手銃「明日之星」。已收到感恩答謝郵件者可查收共嵌晶玉×3000，郵件效期 30 天。[1][2]",
+        "changes": "完成「重建家園·其二」可解鎖重建禁區玩法，透過集成工業供應物資推進建設。[1]"
+      },
+      "sources": [
+        {
+          "title": "「穿越甚大蘑境與你相逢」版本更新",
+          "url": "https://endfield.gryphline.com/zh-tw/news/0740"
+        },
+        {
+          "title": "感恩答謝遊戲內郵件",
+          "url": "https://endfield.gryphline.com/zh-tw/news/5290"
+        }
+      ]
+    },
+    {
+      "name": "崩壞：星穹鐵道",
+      "sections": {
+        "version": "4.7 至 12/23 06:00，4.8 預定同日更新。[1][2]",
+        "ending_events": "4.7 回流網頁活動至 12/23 06:00，邀四位符合資格的回流玩家並完成全部網頁任務，最多可領星瓊×480。已取得 4.7 Discord Quest 專屬獎勵碼者需於 12/21 11:00 前兌換。[3][4]",
+        "banners": "星神★阿哈及光錐自 4.7 更新後至 12/22 15:00，黃泉、丹恆・飲月、景元及其對應光錐自 12/2 12:00 復刻至同一時間。[5]",
+        "upcoming": "12/23 更新後開放 4.8 無名勳禮，至 2/1 03:59。提升免費層級可領星軌通票、自塑塵脂等獎勵。[2]",
+        "free_rewards": "4.8 更新後至 5.0 結束，登入可免費領限定五星耀嘉音及升至 60 級的養成材料。[6]"
+      },
+      "sources": [
+        {
+          "title": "4.7 官方版本更新說明",
+          "url": "https://www.hoyolab.com/article/47394097?reply=1"
+        },
+        {
+          "title": "4.8 無名勳禮公告",
+          "url": "https://www.hoyolab.com/article/47868266"
+        },
+        {
+          "title": "4.7 回流網頁活動",
+          "url": "https://www.hoyolab.com/article/47396790?reply=1"
+        },
+        {
+          "title": "4.7 Discord Quest 兌換期限",
+          "url": "https://www.hoyolab.com/article/47398071?reply=1"
+        },
+        {
+          "title": "4.7 下半活動躍遷",
+          "url": "https://www.hoyolab.com/article/47618004?lang=en-us"
+        },
+        {
+          "title": "登入領限定五星角色公告",
+          "url": "https://www.hoyolab.com/article/47507004?reply=1"
+        }
+      ]
+    }
+  ]
+}
